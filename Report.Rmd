@@ -59,18 +59,27 @@ gg_miss_span(
 ZADANIE DOMOWE: Sprawdź, czy nie masz brudnych danych.
 
 Co może być błędem:
-1. Price:
+1. Price, powierzchnia:
 - < 0
 - musi być liczbą
+-nieralnie niskie/wysokie wartości
 2. District, City, Town:
 - nie moze byc liczbą
 - musi byc w Portugalii
 - musi byc charem
-3. 
+3. Rok budowy
+- z przyszłości np.2030 
+-nieralnie stary np. 1000
+4. dodanie nowej kolumny cena za m2
+-odbiegające od rzeczywistości 
+5. liczba łazienek pokoi itp
+-<0 moze oznaczać błąd 
+-nierealnie duża ilość 
 
 
 
 ```{r}
+library(esquisse)
 
 ```
 
