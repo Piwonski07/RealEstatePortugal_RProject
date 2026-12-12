@@ -1,6 +1,22 @@
-.Rproj.user
+# RStudio i pliki sesji
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
-.Rproj
+*.Rcheck/
+
+# Cache R Markdown
+*_cache/
+/cache/
+
+# macOS (w tym w podfolderach)
 .DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
