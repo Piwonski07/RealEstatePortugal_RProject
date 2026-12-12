@@ -1,0 +1,38 @@
+---
+title: "final_report"
+output: html_document
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
+zadanie lidera na poczatku: Opis źródła danych, kontekstu problemu i
+słownika zmiennych na koncu: zlaczenie wszystkich punktow w spojna
+calosc +code reviev
+
+do dzieła!
+
+## 2. Wprowadzenie
+
+### Źródło danych
+
+Analiza opiera się na zbiorze **Portuguese Real Estate Listings**,
+obejmującym ponad 100 tys. ogłoszeń sprzedaży nieruchomości na rynku
+portugalskim. Dane pochodzą z agregacji ogłoszeń z serwisów
+nieruchomościowych i zawierają informacje m.in. o lokalizacji, typie
+obiektu, powierzchniach, liczbie pomieszczeń, klasie energetycznej, roku
+budowy oraz dacie publikacji oferty.
+
+### Kontekst problemu i pytania badawcze
+
+Rynek nieruchomości charakteryzuje się silnym zróżnicowaniem
+przestrzennym oraz wrażliwością na cechy fizyczne obiektu. Celem
+projektu jest zbadanie, jak lokalizacja, charakterystyka techniczna oraz
+powierzchnia nieruchomości wiążą się z cenami ofertowymi w Portugalii. W
+dalszych etapach odniesiemy się m.in. do: - różnic cenowych pomiędzy
+wybranymi typami nieruchomości oraz dystryktami, - zależności pomiędzy
+powierzchnią nieruchomości a ceną ofertową, - powiązania certyfikatu
+energetycznego z poziomem cen.
+
+### Słownik głównych zmiennych
+
