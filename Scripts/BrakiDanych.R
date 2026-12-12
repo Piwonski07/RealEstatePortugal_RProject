@@ -1,2 +1,0 @@
-# zbadaj braki danych
-"halo"

@@ -9,6 +9,9 @@ library(naniar)
 data <- read_csv("Dane/real_estate_portugal.csv")
 ```
 
+UWAGA: NIE BEDZIEMY PRACOWAĆ NA TYM RAPORCIE!!!
+
+
 # 1. Wprowadzenie
 
 Do napisania
